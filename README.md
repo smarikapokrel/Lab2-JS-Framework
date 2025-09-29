@@ -8,7 +8,7 @@ The project was developed as part of the **JavaScript Frameworks** course.
 
 ---
 
-## 👥 Team Members
+##  Team Members
 - Smarika Pokhrel  
 - Aayush Rasaili  
 

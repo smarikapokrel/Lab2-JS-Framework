@@ -1,0 +1,11 @@
+{
+  "name": "lab2-js-frameworks",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Smarika Pokhrel & Aayush Rasaili",
+  "license": "MIT"
+}
